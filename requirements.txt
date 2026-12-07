@@ -1,0 +1,8 @@
+flask>=3.0
+python-dotenv>=1.0
+google-genai>=1.0
+chromadb>=0.5
+sentence-transformers>=3.0
+pypdf>=4.0
+lingua-language-detector>=2.0
+fpdf2>=2.7

@@ -1,0 +1,407 @@
+{
+ "chunk_chars": 600,
+ "topics": {
+  "inscription_nouveaux": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 1,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 1,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 1,
+    "lang": "EN"
+   }
+  ],
+  "reinscription": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 2,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 2,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 2,
+    "lang": "EN"
+   }
+  ],
+  "duplicata_carte": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 3,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 5,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 5,
+    "lang": "EN"
+   }
+  ],
+  "transfert": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 4,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 6,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 5,
+    "lang": "EN"
+   }
+  ],
+  "stage_conditions": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 5,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 5,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 6,
+    "lang": "EN"
+   }
+  ],
+  "stage_pieces": [
+   {
+    "file": "01_FR_Inscription_Stage_Transfert_FPL.pdf",
+    "page": 6,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 6,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 7,
+    "lang": "EN"
+   }
+  ],
+  "attestation_scolarite": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 1,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 3,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 3,
+    "lang": "EN"
+   }
+  ],
+  "releve_notes": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 2,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 4,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 4,
+    "lang": "EN"
+   }
+  ],
+  "retrait_diplome": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 3,
+    "lang": "FR"
+   },
+   {
+    "file": "04_AR_Inscription_Attestations_FPL.pdf",
+    "page": 6,
+    "lang": "AR"
+   },
+   {
+    "file": "07_EN_Enrollment_Certificates_FPL.pdf",
+    "page": 6,
+    "lang": "EN"
+   }
+  ],
+  "validation_module": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 4,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 1,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 1,
+    "lang": "EN"
+   }
+  ],
+  "compensation": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 5,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 2,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 2,
+    "lang": "EN"
+   }
+  ],
+  "rattrapage": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 6,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 3,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 3,
+    "lang": "EN"
+   }
+  ],
+  "absence_examen": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 7,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 4,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 4,
+    "lang": "EN"
+   }
+  ],
+  "discipline_examen": [
+   {
+    "file": "02_FR_Attestations_Examens_FPL.pdf",
+    "page": 8,
+    "lang": "FR"
+   },
+   {
+    "file": "05_AR_Examens_Transfert_FPL.pdf",
+    "page": 5,
+    "lang": "AR"
+   },
+   {
+    "file": "08_EN_Exams_Internship_FPL.pdf",
+    "page": 5,
+    "lang": "EN"
+   }
+  ],
+  "minhaty_eligibilite": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 1,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 1,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 1,
+    "lang": "EN"
+   }
+  ],
+  "minhaty_redoublement": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 2,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 2,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 2,
+    "lang": "EN"
+   }
+  ],
+  "minhaty_reclamation": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 3,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 3,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 3,
+    "lang": "EN"
+   }
+  ],
+  "amo": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 4,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 4,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 4,
+    "lang": "EN"
+   }
+  ],
+  "horaires": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 5,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 7,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 6,
+    "lang": "EN"
+   }
+  ],
+  "contacts": [
+   {
+    "file": "03_FR_Bourse_AMO_Contacts_FPL.pdf",
+    "page": 6,
+    "lang": "FR"
+   },
+   {
+    "file": "06_AR_Bourse_AMO_Stage_FPL.pdf",
+    "page": 8,
+    "lang": "AR"
+   },
+   {
+    "file": "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf",
+    "page": 7,
+    "lang": "EN"
+   }
+  ]
+ },
+ "pages": {
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#1": "Inscription administrative des nouveaux bacheliers à la FPL Les nouveaux bacheliers effectuent d'abord une pré-inscription en ligne sur le portail de l'Université Abdelmalek Essaâdi, puis déposent leur dossier physique à la scolarité de la Faculté Polydisciplinaire de Larache entre le 1er et le 15 septembre. Le dossier comprend : le baccalauréat original et 2 copies légalisées, 2 copies de la CIN, 4 photos d'identité et le reçu de l'assurance étudiante.",
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#2": "Réinscription des étudiants en S3, S5 et en Master Les étudiants qui poursuivent leur cursus (S3, S5 et Master) renouvellent leur inscription en ligne via l'Espace Numérique de Travail (ENT) avant le 30 septembre. La réinscription suppose la validation du semestre précédent ou l'autorisation de redoubler. Après validation en ligne, l'étudiant imprime sa fiche de réinscription et la dépose à la scolarité pour obtenir sa carte d'étudiant mise à jour.",
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#3": "Duplicata de la carte d'étudiant en cas de perte ou de vol En cas de perte ou de vol de la carte d'étudiant, l'étudiant dépose à la scolarité de la FPL une demande de duplicata accompagnée de la déclaration de perte, d'une copie de la CIN et de 2 photos d'identité. En cas de vol, une copie du procès-verbal de police est exigée. Le duplicata est remis sous 5 jours ouvrables. La carte reste obligatoire pour accéder aux examens.",
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#4": "Transfert universitaire et changement de filière Le transfert vers ou depuis un autre établissement universitaire et le changement de filière se demandent par écrit auprès du Doyen avant la fin septembre. Le dossier contient une lettre de motivation, le relevé de notes, l'attestation de réussite, une copie de la CIN et l'accord de l'établissement d'accueil. Une commission pédagogique étudie chaque demande selon les places disponibles et affiche sa décision.",
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#5": "Convention de stage et PFE : conditions d'éligibilité La convention de stage ou de projet de fin d'études (PFE) est ouverte aux étudiants régulièrement inscrits en 3e année de licence (S5/S6) et en Master, qui disposent de l'accord écrit d'un organisme d'accueil. Le sujet du stage doit être validé par le coordonnateur de la filière. Aucun stage ne peut débuter sans convention signée par toutes les parties.",
+  "01_FR_Inscription_Stage_Transfert_FPL.pdf#6": "Convention de stage : pièces exigées et délai de dépôt Le dossier de convention de stage doit être déposé au moins 10 jours avant le début du stage. Il comprend 3 exemplaires de la convention signés par l'étudiant et l'organisme d'accueil, l'attestation d'assurance responsabilité civile, puis les signatures du coordonnateur de la filière et du Doyen de la FPL. Un exemplaire signé est remis à l'étudiant.",
+  "02_FR_Attestations_Examens_FPL.pdf#1": "Attestation de scolarité : délai et retrait L'attestation de scolarité se demande via l'Espace Numérique de Travail (ENT) de la FPL. Elle est prête sous 24 à 48 heures ouvrables. L'étudiant la retire au guichet de la scolarité en présentant sa carte d'étudiant ou sa CIN. Il faut être régulièrement inscrit pour l'année universitaire en cours. La demande peut être renouvelée autant de fois que nécessaire.",
+  "02_FR_Attestations_Examens_FPL.pdf#2": "Relevé de notes : conditions de délivrance Le relevé de notes est délivré après la publication officielle des résultats de la session normale ou de la session de rattrapage. L'étudiant dépose le formulaire de demande avec une copie de sa carte d'étudiant. Le relevé est remis uniquement à l'intéressé ; un tiers doit présenter une procuration légalisée ainsi que sa propre CIN.",
+  "02_FR_Attestations_Examens_FPL.pdf#3": "Retrait du diplôme de licence ou de master et attestation de réussite Le diplôme se retire au service des diplômes de la FPL après la délibération finale et la signature du jury. Le lauréat présente sa CIN originale et la copie du récépissé de demande. En attendant le diplôme, une attestation de réussite est délivrée sur demande à la scolarité. Le retrait par un tiers exige une procuration légalisée.",
+  "02_FR_Attestations_Examens_FPL.pdf#4": "Règlement des examens : validation d'un module Un module est validé lorsque l'étudiant obtient une note supérieure ou égale à 10/20. La note du module est la moyenne de ses éléments pondérés par leurs coefficients. Un module validé est acquis définitivement et ne peut plus être repassé. Les résultats sont affichés à la FPL et publiés sur l'ENT après la délibération du jury.",
+  "02_FR_Attestations_Examens_FPL.pdf#5": "Compensation entre modules et validation du semestre Le semestre est validé par compensation lorsque la moyenne générale des modules est supérieure ou égale à 10/20, à condition qu'aucune note ne soit inférieure à 05/20. Une seule note inférieure à 05/20 bloque la compensation : le module concerné doit alors être repassé en session de rattrapage. Les modules validés par compensation sont acquis avec leurs crédits.",
+  "02_FR_Attestations_Examens_FPL.pdf#6": "Session de rattrapage : modules concernés et calendrier La session de rattrapage est organisée après la session normale pour les modules non validés. L'étudiant repasse uniquement les modules dont la note est inférieure à 10/20. La note obtenue au rattrapage remplace celle de la session normale pour le module concerné. Le calendrier des épreuves est affiché à la FPL et sur l'ENT au moins 7 jours avant le début de la session.",
+  "02_FR_Attestations_Examens_FPL.pdf#7": "Justification d'une absence à l'examen : certificat médical sous 48 heures Toute absence à un examen doit être justifiée. L'étudiant dépose un certificat médical à la scolarité dans un délai de 48 heures après l'épreuve. Si l'absence est justifiée, l'étudiant conserve le droit de passer la session de rattrapage. Sans justificatif remis dans ce délai, la note zéro est attribuée à l'épreuve manquée.",
+  "02_FR_Attestations_Examens_FPL.pdf#8": "Discipline en salle d'examen : retard, carte d'étudiant et fraude L'accès à la salle d'examen est refusé après 15 minutes de retard. L'étudiant doit présenter sa carte d'étudiant ou sa CIN. Les téléphones portables doivent être éteints et rangés. Toute tentative de fraude entraîne l'annulation de l'épreuve et la saisine du conseil de discipline de la FPL.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#1": "Bourse universitaire Minhaty : conditions d'éligibilité La bourse universitaire se demande en ligne sur la plateforme Minhaty avec le numéro Massar, la CIN et l'inscription au Registre social unifié (RSU). Le dépôt de la demande ne garantit pas l'octroi de la bourse : l'attribution dépend des critères sociaux fixés par le ministère. Le boursier doit s'inscrire chaque année à la FPL pour conserver son droit.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#2": "Bourse et redoublement : la demi-bourse En cas de redoublement d'une année universitaire, la bourse Minhaty est réduite de moitié : c'est la demi-bourse. Elle est rétablie en totalité dès que l'étudiant valide son année. Le boursier doit renouveler son inscription administrative et pédagogique chaque année. L'étudiant qui passe au cycle suivant conserve son droit à la bourse sous réserve de réussite.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#3": "Réclamation pour retard de paiement de la bourse : dossier à fournir Pour réclamer un retard de versement de la bourse, l'étudiant dépose au bureau des bourses de la FPL un dossier contenant une copie de la CIN, l'attestation de scolarité et un relevé d'identité bancaire (RIB). Le numéro de la demande de bourse doit figurer dans la réclamation, transmise à l'ONOUSC, l'office national des œuvres universitaires sociales et culturelles. L'étudiant conserve le récépissé de dépôt.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#4": "Couverture santé des étudiants : AMO étudiant Les étudiants de l'enseignement supérieur bénéficient de l'assurance maladie obligatoire de base (AMO étudiant). L'inscription se fait en ligne sur le portail de la CNSS avec la CIN et le numéro Massar, après l'inscription administrative à la FPL. La couverture est valable pendant la durée des études. L'étudiant déjà couvert par un parent n'a pas à s'inscrire une seconde fois.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#5": "Horaires des guichets de la scolarité de la FPL Le guichet de la scolarité de la FPL est ouvert du lundi au vendredi, de 9h00 à 12h00 et de 14h30 à 16h30. Il est fermé le samedi, le dimanche et les jours fériés. Ces horaires sont indicatifs : ils peuvent évoluer pendant les périodes d'inscription et d'examens et sont affichés à l'entrée du bureau de la scolarité.",
+  "03_FR_Bourse_AMO_Contacts_FPL.pdf#6": "Contacts officiels de la Faculté Polydisciplinaire de Larache Faculté Polydisciplinaire de Larache, Université Abdelmalek Essaâdi. Adresse postale : B.P 745, Poste Principale, Larache 92004. Téléphone : +212 5 39 52 39 60. Site web : www.fpl.ma. Pour toute demande de document, présentez-vous au guichet de la scolarité muni de votre carte d'étudiant ou de votre CIN.",
+  "04_AR_Inscription_Attestations_FPL.pdf#1": "التسجيل الإداري للطلبة الجدد بالكلية متعددة التخصصات بالعرائش يقوم الحاصلون الجدد على الباكالوريا بالتسجيل المسبق عبر الإنترنت في بوابة جامعة عبد المالك السعدي، ثم يودعون ملفهم الورقي بمصلحة الشؤون الطلابية بالكلية ما بين فاتح شتنبر وخامس عشر منه. يتكون الملف من أصل شهادة الباكالوريا ونسختين مصادق عليهما، ونسختين من بطاقة التعريف الوطنية، وأربع صور شمسية، ووصل التأمين الخاص بالطلبة.",
+  "04_AR_Inscription_Attestations_FPL.pdf#2": "إعادة التسجيل للطلبة في الفصلين الثالث والخامس وفي سلك الماستر يجدد الطلبة الذين يتابعون دراستهم في الفصل الثالث والفصل الخامس وسلك الماستر تسجيلهم عبر الإنترنت من خلال الفضاء الرقمي للطالب قبل نهاية شهر شتنبر. تشترط إعادة التسجيل استيفاء الفصل السابق أو الترخيص بإعادة السنة. بعد المصادقة الإلكترونية يطبع الطالب استمارة إعادة التسجيل ويودعها بمصلحة الشؤون الطلابية للحصول على بطاقة الطالب المحينة.",
+  "04_AR_Inscription_Attestations_FPL.pdf#3": "شهادة التسجيل : الأجل وكيفية السحب تطلب شهادة التسجيل عبر الفضاء الرقمي للطالب الخاص بالكلية، وتنجز في أجل أربع وعشرين إلى ثماني وأربعين ساعة من أيام العمل. تسحب الشهادة من شباك مصلحة الشؤون الطلابية مع الإدلاء ببطاقة الطالب أو ببطاقة التعريف الوطنية. يشترط أن يكون الطالب مسجلا بصفة قانونية في السنة الجامعية الجارية، ويمكن تجديد الطلب كلما دعت الحاجة إلى ذلك.",
+  "04_AR_Inscription_Attestations_FPL.pdf#4": "كشف النقط : شروط التسليم يسلم كشف النقط بعد الإعلان الرسمي عن نتائج الدورة العادية أو الدورة الاستدراكية. الوثائق المطلوبة هي استمارة الطلب ونسخة من بطاقة الطالب. لا يسلم كشف النقط لأي شخص آخر غير الطالب إلا بوكالة مصادق عليها مرفقة بنسخة من بطاقة التعريف الوطنية للوكيل. يسلم الكشف بمصلحة الشؤون الطلابية داخل أجل ثماني وأربعين ساعة من أيام العمل بعد تقديم الطلب.",
+  "04_AR_Inscription_Attestations_FPL.pdf#5": "نسخة ثانية من بطاقة الطالب عند الضياع أو السرقة في حالة ضياع بطاقة الطالب أو سرقتها يودع الطالب بمصلحة الشؤون الطلابية بالكلية طلب نسخة ثانية مرفقا بتصريح بالضياع ونسخة من بطاقة التعريف الوطنية وصورتين شمسيتين. وفي حالة السرقة يطلب الإدلاء بنسخة من محضر الشرطة. تسلم النسخة الثانية في أجل خمسة أيام من أيام العمل، وتظل بطاقة الطالب إلزامية لولوج قاعة الامتحان.",
+  "04_AR_Inscription_Attestations_FPL.pdf#6": "سحب الدبلوم : الإجازة والماستر وشهادة النجاح يسحب الدبلوم من مصلحة الدبلومات بالكلية بعد المداولات النهائية وتوقيع لجنة المناقشة. يدلي الخريج ببطاقة التعريف الوطنية الأصلية ونسخة من وصل طلب الدبلوم. وفي انتظار الدبلوم تسلم شهادة النجاح عند الطلب بمصلحة الشؤون الطلابية. ويشترط لسحب الدبلوم من طرف الغير وكالة مصادق عليها، ويمكن للخريج الاستفسار عن جاهزية الدبلوم لدى المصلحة المعنية.",
+  "05_AR_Examens_Transfert_FPL.pdf#1": "نظام الامتحانات : استيفاء الوحدة تعتبر الوحدة مستوفاة إذا حصل الطالب على نقطة تساوي أو تفوق عشرة على عشرين. تحتسب نقطة الوحدة من معدل العناصر المكونة لها حسب معاملاتها. الوحدة المستوفاة تبقى مكتسبة نهائيا ولا يمكن إعادة اجتيازها. تعلن النتائج بالكلية وتنشر على الفضاء الرقمي للطالب بعد مداولات لجنة الامتحانات، ولا تعتبر النقطة نهائية إلا بعد مصادقة اللجنة على المحضر النهائي.",
+  "05_AR_Examens_Transfert_FPL.pdf#2": "التكامل بين الوحدات واستيفاء الفصل يستوفى الفصل بالتكامل إذا كان المعدل العام للوحدات يساوي أو يفوق عشرة على عشرين شريطة ألا تقل أي نقطة عن خمسة على عشرين. وجود نقطة واحدة أقل من خمسة على عشرين يمنع التكامل ويجب على الطالب إعادة اجتياز الوحدة المعنية في الدورة الاستدراكية. الوحدات المستوفاة بالتكامل تكتسب مع ما يقابلها من رصيد، ولا يعاد اجتيازها في أي دورة لاحقة.",
+  "05_AR_Examens_Transfert_FPL.pdf#3": "الدورة الاستدراكية : شروطها وموعدها تنظم الدورة الاستدراكية بعد الدورة العادية للوحدات غير المستوفاة. يعيد الطالب اجتياز الوحدات التي تقل نقطتها عن عشرة على عشرين فقط. تعوض النقطة المحصل عليها في الاستدراك نقطة الدورة العادية بالنسبة للوحدة المعنية. يعلن عن جدول الامتحانات بالكلية وعلى الفضاء الرقمي للطالب قبل سبعة أيام على الأقل من انطلاق الدورة، ولا يسمح بإعادة الوحدات المستوفاة لتحسين النقطة.",
+  "05_AR_Examens_Transfert_FPL.pdf#4": "تبرير الغياب عن الامتحان : شهادة طبية داخل ثماني وأربعين ساعة يجب تبرير كل غياب عن الامتحان. يودع الطالب شهادة طبية لدى مصلحة الشؤون الطلابية داخل أجل ثماني وأربعين ساعة من تاريخ الامتحان. في حالة قبول التبرير يحتفظ الطالب بحقه في اجتياز الدورة الاستدراكية. وفي غياب الوثيقة المبررة داخل هذا الأجل تمنح النقطة صفر للامتحان الذي تم التغيب عنه، ويسلم للطالب وصل إيداع الشهادة الطبية.",
+  "05_AR_Examens_Transfert_FPL.pdf#5": "الانضباط داخل قاعة الامتحان : التأخر وبطاقة الطالب والغش يمنع الدخول إلى قاعة الامتحان بعد مرور خمس عشرة دقيقة على انطلاق الاختبار. يجب على الطالب الإدلاء ببطاقة الطالب أو ببطاقة التعريف الوطنية. يجب إغلاق الهواتف المحمولة ووضعها بعيدا. كل محاولة غش تؤدي إلى إلغاء الاختبار وإحالة الطالب على المجلس التأديبي للكلية، ويجب احترام مكان الجلوس المخصص واتباع تعليمات المراقبين.",
+  "05_AR_Examens_Transfert_FPL.pdf#6": "الانتقال الجامعي وتغيير الشعبة بالكلية يقدم طلب الانتقال إلى مؤسسة جامعية أخرى أو تغيير الشعبة كتابيا إلى عميد الكلية قبل متم شتنبر. يتضمن الملف رسالة تحفيزية وكشف النقط وشهادة النجاح ونسخة من بطاقة التعريف الوطنية وموافقة المؤسسة المستقبلة. تدرس لجنة بيداغوجية كل طلب حسب المقاعد المتوفرة وتعلن القرار عن طريق التعليق، ويفضل إيداع الطلب في أقرب وقت.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#1": "المنحة الجامعية منحتي : شروط الاستفادة يقدم طلب المنحة الجامعية عبر منصة منحتي باستعمال رقم مسار وبطاقة التعريف الوطنية والتسجيل في السجل الاجتماعي الموحد. إيداع الطلب لا يضمن الاستفادة، إذ يرتبط منح المنحة بالمعايير الاجتماعية التي تحددها الوزارة. يجب على الطالب الممنوح التسجيل بالكلية كل سنة للحفاظ على حقه، ويفضل الاحتفاظ بمرجع الطلب وبما يثبت إيداعه.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#2": "المنحة وتكرار السنة الجامعية : نصف منحة في حالة تكرار السنة الجامعية تخفض المنحة إلى النصف أي نصف منحة وتسترجع كاملة عند النجاح. يشترط على الطالب الممنوح التسجيل الإداري والبيداغوجي كل سنة. ويحتفظ الطالب الذي ينتقل إلى السلك الموالي بحقه في المنحة شريطة النجاح في السنة التي يتابعها. ولا يطبق هذا التخفيض إلا على السنة المكررة، وتعود المنحة إلى وضعها العادي بعد استيفاء السنة.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#3": "شكاية حول تأخر صرف المنحة : الملف المطلوب لتقديم شكاية حول تأخر صرف المنحة، يجب إيداع ملف بمكتب المنح بالكلية مرفوقا بنسخة من بطاقة التعريف الوطنية وشهادة التسجيل وكشف الهوية البنكية. يذكر في الشكاية رقم طلب المنحة. تحال الشكاية على المصالح المختصة بالمكتب الوطني للأعمال الجامعية الاجتماعية والثقافية، ويفضل الاحتفاظ بنسخة من الملف المودع ووصل الإيداع.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#4": "التغطية الصحية للطلبة : التأمين الإجباري الأساسي عن المرض يستفيد طلبة التعليم العالي من التأمين الإجباري الأساسي عن المرض الخاص بالطلبة. يتم التسجيل عبر الإنترنت في بوابة الصندوق الوطني للضمان الاجتماعي ببطاقة التعريف الوطنية ورقم مسار، بعد التسجيل الإداري بالكلية. تسري التغطية طيلة مدة الدراسة، ولا يحتاج الطالب المغطى عبر أحد والديه إلى تسجيل ثان.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#5": "اتفاقية التدريب ومشروع نهاية الدراسة : شروط الاستفادة تمنح اتفاقية التدريب أو مشروع نهاية الدراسة للطلبة المسجلين بصفة قانونية في السنة الثالثة من الإجازة، أي الفصل الخامس والفصل السادس، وفي سلك الماستر، والحاصلين على موافقة كتابية من مؤسسة مستقبلة. يجب أن يصادق منسق الشعبة على موضوع التدريب. ولا يمكن بدء أي تدريب دون اتفاقية موقعة من جميع الأطراف.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#6": "اتفاقية التدريب : الوثائق المطلوبة وأجل الإيداع يجب إيداع ملف اتفاقية التدريب قبل عشرة أيام على الأقل من بداية التدريب. يتكون الملف من ثلاث نسخ من الاتفاقية موقعة من الطالب والمؤسسة المستقبلة، وشهادة التأمين عن المسؤولية المدنية، ثم توقيع منسق الشعبة وعميد الكلية. تسلم للطالب نسخة موقعة، وتحتفظ الكلية بنسخة ثانية والمؤسسة المستقبلة بنسخة ثالثة. لا يقبل أي ملف ناقص أو مودع خارج الأجل.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#7": "ساعات استقبال مصلحة الشؤون الطلابية بالكلية تفتح مصلحة الشؤون الطلابية أبوابها من الاثنين إلى الجمعة، من التاسعة إلى الثانية عشرة صباحا ومن الثانية والنصف إلى الرابعة والنصف بعد الزوال. وتغلق يومي السبت والأحد وأيام العطل. هذه الساعات إرشادية وقد تتغير خلال فترات التسجيل والامتحانات، وتعلق بمدخل مصلحة الشؤون الطلابية بالكلية. يرجى الحضور قبل نهاية الاستقبال بنصف ساعة على الأقل.",
+  "06_AR_Bourse_AMO_Stage_FPL.pdf#8": "معلومات الاتصال بالكلية متعددة التخصصات بالعرائش الكلية متعددة التخصصات بالعرائش، جامعة عبد المالك السعدي، المغرب. العنوان البريدي صندوق بريد رقم سبعمائة وخمسة وأربعون، المكتب الرئيسي للبريد، العرائش. رقم الهاتف والموقع الإلكتروني الرسميان معلنان في الصفحة الرسمية للكلية. لأي طلب وثيقة، توجه إلى شباك مصلحة الشؤون الطلابية حاملا بطاقة الطالب أو بطاقة التعريف الوطنية.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#1": "Enrollment of new baccalaureate graduates at FPL Larache New high school graduates first complete an online pre-registration on the Abdelmalek Essaadi University portal, then submit their paper file to the registrar's office (scolarité) of the Polydisciplinary Faculty of Larache between September 1 and 15. The file contains: the original Baccalaureate and 2 legalized copies, 2 copies of the national ID card (CIN), 4 passport photos and the student insurance receipt.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#2": "Re-enrollment of S3, S5 and Master students Continuing students (S3, S5 and Master) renew their registration online through the Student Digital Workspace (ENT) before September 30. Re-enrollment requires that the previous semester was validated or that repeating the year was authorized. After the online validation, the student prints the re-enrollment form and hands it to the registrar's office to receive an updated student card.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#3": "School enrollment certificate (attestation de scolarité): delay and pick-up The enrollment certificate (attestation de scolarité) is requested through the Student Digital Workspace (ENT) of the faculty. It is ready within 24 to 48 working hours. The student collects it at the registrar's window by showing the student card or the national ID card (CIN). The student must be regularly enrolled for the current academic year.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#4": "Transcript of grades (relevé de notes): how to obtain it The transcript of grades (relevé de notes) is issued after the official publication of the results of the regular session or of the resit session. The student submits the request form together with a copy of the student card. The transcript is handed only to the student; a third person must present a legalized power of attorney and their own ID card.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#5": "Replacement of a lost or stolen student card If a student card is lost or stolen, the student submits a replacement request to the registrar's office with a loss declaration, a copy of the CIN and 2 passport photos. In case of theft, a copy of the police report is required. The replacement card is issued within 5 working days. The student card remains mandatory to enter the exam room.",
+  "07_EN_Enrollment_Certificates_FPL.pdf#6": "Collecting the diploma: Bachelor's or Master's degree and certificate of success The diploma is collected at the diploma office of the faculty after the final deliberation and the signature of the jury. The graduate shows the original national ID card (CIN) and a copy of the diploma request receipt. While waiting for the diploma, a certificate of success is issued on request by the registrar's office. Collection by a third person requires a legalized power of attorney.",
+  "08_EN_Exams_Internship_FPL.pdf#1": "Exam regulations: how a module is validated A module is validated when the student obtains a grade greater than or equal to 10/20. The module grade is the average of its components weighted by their coefficients. A validated module is permanently acquired and cannot be taken again. Results are posted at the faculty and published on the ENT after the jury deliberation.",
+  "08_EN_Exams_Internship_FPL.pdf#2": "Compensation between modules and semester validation A semester is validated by compensation when the overall average of its modules is greater than or equal to 10/20 and no grade is below 05/20. A single grade below 05/20 blocks the compensation, and the module concerned must be retaken in the resit session. Modules validated by compensation are acquired together with their credits.",
+  "08_EN_Exams_Internship_FPL.pdf#3": "Resit session (rattrapage): eligible modules and schedule The resit session (rattrapage) is held after the regular session for modules that were not validated. Students retake only the modules with a grade below 10/20. The grade obtained in the resit replaces the grade of the regular session for that module. The exam timetable is posted at the faculty and on the ENT at least 7 days before the session starts.",
+  "08_EN_Exams_Internship_FPL.pdf#4": "Justifying an absence from an exam: medical certificate within 48 hours Every absence from an exam must be justified. The student submits a medical certificate to the registrar's office within 48 hours after the exam. If the absence is accepted, the student keeps the right to take the resit session. Without a justification submitted within that time, the grade zero is given to the missed exam.",
+  "08_EN_Exams_Internship_FPL.pdf#5": "Exam room discipline: late arrival, student card and cheating Entry to the exam room is refused after 15 minutes of delay. Students must show their student card or national ID card. Mobile phones must be switched off and put away. Any attempt to cheat leads to the cancellation of the exam and a referral to the disciplinary board of the faculty. Students must follow the invigilators' instructions.",
+  "08_EN_Exams_Internship_FPL.pdf#6": "Internship agreement (convention de stage) and PFE: eligibility The internship agreement (convention de stage) or final-year project (PFE) is open to students regularly enrolled in the 3rd year of the Bachelor (S5/S6) and in Master programs who hold the written approval of a host organization. The internship topic must be approved by the program coordinator. No internship may start without an agreement signed by all parties.",
+  "08_EN_Exams_Internship_FPL.pdf#7": "Internship agreement: required documents and submission deadline The internship agreement file must be submitted at least 10 days before the internship starts. It contains 3 copies of the agreement signed by the student and the host organization, the civil liability insurance certificate, and the signatures of the program coordinator and of the Dean of FPL. One signed copy is returned to the student.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#1": "University scholarship (Minhaty): eligibility The university scholarship is requested online on the Minhaty platform with the Massar number, the CIN and the registration in the Unified Social Registry (RSU). Submitting the application does not guarantee the award: it depends on the social criteria set by the ministry. A scholarship holder must enroll at FPL every year to keep the right to the scholarship.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#2": "Scholarship and repeating a year: half scholarship If a student repeats an academic year, the Minhaty scholarship is reduced by half (half scholarship) and is restored in full once the student validates the year. The scholarship holder must renew the administrative and pedagogical enrollment every year. A student who moves on to the next cycle keeps the right to the scholarship provided that the year is passed.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#3": "Scholarship complaint for a payment delay: required documents To file a complaint about a delay in the payment of the scholarship, the student submits a file to the scholarship office of the faculty with a copy of the national ID card (CIN), the enrollment certificate and a bank account statement (RIB). The scholarship application number must be quoted in the complaint, which is forwarded to ONOUSC, the national office in charge of student social services.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#4": "Student health coverage: AMO compulsory health insurance Higher-education students are covered by the compulsory basic health insurance (AMO for students). Registration is done online on the CNSS portal with the CIN and the Massar number, after the administrative enrollment at FPL. The coverage is valid for the duration of the studies. A student who is already covered through a parent does not need to register again.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#5": "University transfer and change of study program A transfer to or from another university institution and a change of study program are requested in writing from the Dean before the end of September. The file contains a motivation letter, the transcript of grades, the certificate of success, a copy of the CIN and the agreement of the receiving institution. A pedagogical committee reviews each request according to available places and posts its decision.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#6": "Opening hours of the FPL registrar's office (scolarité) The registrar's office (scolarité) of FPL is open Monday to Friday, from 9:00 to 12:00 and from 14:30 to 16:30. It is closed on Saturdays, Sundays and public holidays. These hours are indicative: they may change during enrollment and exam periods and are posted at the entrance of the registrar's office.",
+  "09_EN_Scholarship_AMO_Transfer_Contacts_FPL.pdf#7": "Official contact details of the Polydisciplinary Faculty of Larache Polydisciplinary Faculty of Larache (FPL), Abdelmalek Essaâdi University. Postal address: B.P 745, Poste Principale, Larache 92004, Morocco. Telephone: +212 5 39 52 39 60. Website: www.fpl.ma. For any document request, go to the registrar's window with your student card or your national ID card (CIN)."
+ }
+}

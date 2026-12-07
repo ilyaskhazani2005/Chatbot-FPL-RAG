@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Index vectoriel genere localement & sauvegardes temporaires
+chroma_db/
+_backup/
+evaluation_results.txt
+
+# Editeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
