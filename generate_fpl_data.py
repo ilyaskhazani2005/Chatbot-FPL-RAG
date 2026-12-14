@@ -111,7 +111,7 @@ FR_2 = Doc("02_FR_Attestations_Examens_FPL.pdf", "FR", (
           "Le relevé de notes est délivré après la publication officielle des résultats de la session normale ou de "
           "la session de rattrapage. L'étudiant dépose le formulaire de demande avec une copie de sa carte d'étudiant. "
           "Le relevé est remis uniquement à l'intéressé ; un tiers doit présenter une procuration légalisée ainsi que "
-          "sa propre CIN."),
+          "sa propre CIN. Le d?lai de d?livrance est de 48 heures ouvrables."),
     Block("retrait_diplome",
           "Retrait du diplôme de licence ou de master et attestation de réussite",
           "Le diplôme se retire au service des diplômes de la FPL après la délibération finale et la signature du "
@@ -334,7 +334,7 @@ EN_1 = Doc("07_EN_Enrollment_Certificates_FPL.pdf", "EN", (
           "The transcript of grades (relevé de notes) is issued after the official publication of the results of the "
           "regular session or of the resit session. The student submits the request form together with a copy of the "
           "student card. The transcript is handed only to the student; a third person must present a legalized power "
-          "of attorney and their own ID card."),
+          "of attorney and their own ID card. It is issued within 48 working hours."),
     Block("duplicata_carte",
           "Replacement of a lost or stolen student card",
           "If a student card is lost or stolen, the student submits a replacement request to the registrar's office "

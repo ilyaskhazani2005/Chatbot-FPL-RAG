@@ -1,4 +1,4 @@
-﻿"""Moteur RAG multilingue : PDF -> chunks -> embeddings -> ChromaDB persistant."""
+"""Moteur RAG multilingue : PDF -> chunks -> embeddings -> ChromaDB persistant."""
 from __future__ import annotations
 
 import logging
@@ -33,7 +33,7 @@ CHUNK_OVERLAP_WORDS = 12
 ADD_BATCH = 256
 
 MAX_DISTANCE = float(os.getenv("RAG_MAX_DISTANCE", "0.62"))
-DISTANCE_MARGIN = 0.15
+DISTANCE_MARGIN = 0.10
 MAX_CONTEXT_CHARS = 3000
 EMBED_CACHE_SIZE = 256
 
@@ -44,7 +44,7 @@ _FILE_LANG_RE = re.compile(r"_(FR|AR|EN)_")
 
 
 def file_language(filename: str) -> str:
-    """Langue dÃ©duite du nom de fichier (``..._FR_...``), ou chaÃ®ne vide si inconnue."""
+    """Langue déduite du nom de fichier (``..._FR_...``), ou chaîne vide si inconnue."""
     match = _FILE_LANG_RE.search(filename)
     return match.group(1) if match else ""
 
@@ -84,10 +84,10 @@ class RetrievalResult:
 
 
 class MultilingualRAGEngine:
-    """Indexation PDF + recherche sÃ©mantique cross-lingue avec prioritÃ© linguistique."""
+    """Indexation PDF + recherche sémantique cross-lingue avec priorité linguistique."""
 
     def __init__(self) -> None:
-        log.info("Chargement du modÃ¨le d'embeddings multilingue...")
+        log.info("Chargement du modèle d'embeddings multilingue...")
         self.embedder = SentenceTransformer(EMBEDDING_MODEL_NAME)
         self.embedder.encode(["FPL Larache warmup"], normalize_embeddings=True)
 
@@ -141,7 +141,7 @@ class MultilingualRAGEngine:
         return vector
 
     def embed(self, text: str) -> list[float]:
-        """Embedding normalisÃ© d'un texte (utilisÃ© aussi par le script d'Ã©valuation)."""
+        """Embedding normalisé d'un texte (utilisé aussi par le script d'évaluation)."""
         return self._embed_query(text)
 
     def _read_pdf(self, filename: str) -> tuple[list[str], list[dict[str, Any]], list[str]]:
@@ -152,14 +152,14 @@ class MultilingualRAGEngine:
             reader = PdfReader(str(DATA_DIR / filename))
             pages = list(reader.pages)
         except Exception as exc:  # noqa: BLE001 - un PDF corrompu ne doit pas bloquer l'indexation
-            log.warning("PDF illisible ignorÃ© : %s (%s)", filename, exc)
+            log.warning("PDF illisible ignoré : %s (%s)", filename, exc)
             return documents, metadatas, ids
 
         found_text = False
         for page_idx, page in enumerate(pages, start=1):
             try:
                 raw = page.extract_text() or ""
-            except Exception as exc:  # noqa: BLE001 - extraction pypdf : formats variÃ©s
+            except Exception as exc:  # noqa: BLE001 - extraction pypdf : formats variés
                 log.warning("Page %d illisible dans %s (%s)", page_idx, filename, exc)
                 raw = ""
             cleaned = " ".join(raw.split())
@@ -171,7 +171,7 @@ class MultilingualRAGEngine:
                 metadatas.append({"source": filename, "page": page_idx})
                 ids.append(f"{filename}::p{page_idx}::c{n}")
         if not found_text:
-            log.warning("Aucun texte extractible (PDF scannÃ© ?) : %s", filename)
+            log.warning("Aucun texte extractible (PDF scanné ?) : %s", filename)
         return documents, metadatas, ids
 
     def build_index(self, force_rebuild: bool = False) -> int:
@@ -180,7 +180,7 @@ class MultilingualRAGEngine:
                 try:
                     self.client.delete_collection(COLLECTION_NAME)
                 except ValueError:
-                    log.info("Aucune collection existante Ã  supprimer.")
+                    log.info("Aucune collection existante à supprimer.")
                 self.collection = self._open_collection()
                 with self._embed_lock:
                     self._embed_cache.clear()

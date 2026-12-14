@@ -1,6 +1,9 @@
 """Serveur Flask du chatbot administratif FPL (FR / AR / EN)."""
 from __future__ import annotations
 
+import re
+from pathlib import Path
+
 import logging
 import os
 import secrets
@@ -47,14 +50,14 @@ FOLLOWUP_MAX_WORDS = 8
 TOP_K = 4
 
 ERROR_TEXTS = {
-    "FR": "Une erreur interne est survenue. Veuillez rÃ©essayer.",
-    "AR": "Ø­Ø¯Ø« Ø®Ø·Ø£ Ø¯Ø§Ø®Ù„ÙŠ. ÙŠØ±Ø¬Ù‰ Ø§Ù„Ù…Ø­Ø§ÙˆÙ„Ø© Ù…Ø±Ø© Ø£Ø®Ø±Ù‰.",
+    "FR": "Une erreur interne est survenue. Veuillez réessayer.",
+    "AR": "حدث خطأ داخلي. يرجى المحاولة مرة أخرى.",
     "EN": "An internal error occurred. Please try again.",
 }
 
 
 class SessionMemory:
-    """MÃ©moire conversationnelle lÃ©gÃ¨re : N derniers Ã©changes par session, avec expiration."""
+    """Mémoire conversationnelle légère : N derniers échanges par session, avec expiration."""
 
     def __init__(self, max_turns: int, ttl_s: int, max_sessions: int) -> None:
         self._max_turns = max_turns
@@ -100,7 +103,7 @@ pdf_count = len(rag.get_pdf_files())
 llm = GeminiRAGClient()
 memory = SessionMemory(MEMORY_TURNS, MEMORY_TTL_S, MAX_SESSIONS)
 log.info(
-    "%d PDF | %d segments | modÃ¨le=%s | repli=%s",
+    "%d PDF | %d segments | modèle=%s | repli=%s",
     pdf_count, indexed_count, llm.model_id, llm.fallback_model_id,
 )
 
@@ -136,12 +139,16 @@ def index() -> str:
     return render_template("index.html", indexed_chunks=rag.count(), pdf_count=len(rag.get_pdf_files()))
 
 
+VISUAL_DIR = Path(DATA_DIR).parent / "docs_visual"
+
+
 @app.route("/documents/<path:filename>")
 def documents(filename: str) -> Response:
-    """Sert uniquement les PDF du dossier data/ (protection contre la traversÃ©e de chemin)."""
+    """Sert les PDF visuels si disponibles, sinon ceux de data/."""
     if not filename.lower().endswith(".pdf"):
         return Response("Not found", status=404)
-    return send_from_directory(DATA_DIR, filename, mimetype="application/pdf")
+    target_dir = VISUAL_DIR if (VISUAL_DIR / filename).is_file() else DATA_DIR
+    return send_from_directory(str(target_dir), filename, mimetype="application/pdf")
 
 
 @app.route("/health", methods=["GET"])
@@ -165,9 +172,20 @@ def chat() -> tuple[Response, int] | Response:
     if not user_message:
         return jsonify({"error": "Message vide."}), 400
     if len(user_message) > MAX_MESSAGE_CHARS:
-        return jsonify({"error": f"Message trop long (max {MAX_MESSAGE_CHARS} caractÃ¨res)."}), 400
+        return jsonify({"error": f"Message trop long (max {MAX_MESSAGE_CHARS} caractères)."}), 400
 
+    requested_lang = str(data.get("lang") or "").strip().upper()
     lang_info = detect_language(user_message)
+    if requested_lang in {"FR", "AR", "EN"}:
+        lang_names = {"FR": "Français", "AR": "العربية", "EN": "English"}
+        lang_info = {
+            **lang_info,
+            "code": requested_lang,
+            "name": lang_names[requested_lang],
+            "forced": True,
+        }
+        if "rtl" in lang_info:
+            lang_info["rtl"] = requested_lang == "AR"
     try:
         sid = _session_id()
         history = memory.get(sid)
@@ -178,7 +196,10 @@ def chat() -> tuple[Response, int] | Response:
         if quick:
             answer, cached, mode = quick, True, "greeting"
         else:
-            hint = history[-1].question if history and len(user_message.split()) <= FOLLOWUP_MAX_WORDS else ""
+            words = set(user_message.lower().replace('?', ' ').replace(',', ' ').split())
+            markers = {'et', 'and', 'ou', 'or', 'ca', 'cela', 'ce', 'cette', 'ces', 'delai', 'combien', 'quand', 'it', 'this', 'that', 'these', 'those', 'when', 'where'}
+            is_followup = bool(words & markers)
+            hint = history[-1].question if history and len(user_message.split()) <= FOLLOWUP_MAX_WORDS and is_followup else ''
             retrieval = rag.retrieve(
                 user_message,
                 top_k=TOP_K,
@@ -197,7 +218,7 @@ def chat() -> tuple[Response, int] | Response:
             best = retrieval.best_distance
             if mode != "no_context":
                 memory.add(sid, user_message, answer)
-    except Exception as exc:  # noqa: BLE001 - dernier filet de sÃ©curitÃ© de la route
+    except Exception as exc:  # noqa: BLE001 - dernier filet de sécurité de la route
         log.exception("Erreur /chat : %s", type(exc).__name__)
         return jsonify({"error": ERROR_TEXTS.get(lang_info["code"], ERROR_TEXTS["FR"])}), 500
 
@@ -226,12 +247,20 @@ def clear() -> Response:
 
 @app.route("/reindex", methods=["POST"])
 def reindex() -> tuple[Response, int] | Response:
+    admin_token = os.getenv("ADMIN_TOKEN", "").strip()
+    if admin_token:
+        auth = request.headers.get("Authorization", "")
+        token = auth.removeprefix("Bearer ").strip() if auth.startswith("Bearer ") else request.headers.get("X-Admin-Token", "").strip()
+        if not secrets.compare_digest(token, admin_token):
+            return jsonify({"status": "error", "message": "Non autoris?."}), 403
+    elif request.remote_addr not in {"127.0.0.1", "::1"}:
+        return jsonify({"status": "error", "message": "Acc?s local uniquement."}), 403
     try:
         count = rag.build_index(force_rebuild=True)
         files = rag.get_pdf_files()
         llm.clear_cache()
         return jsonify({"status": "ok", "indexed_chunks": count, "pdf_count": len(files), "files": files})
-    except Exception as exc:  # noqa: BLE001 - toute erreur d'indexation est renvoyÃ©e au client
+    except Exception as exc:  # noqa: BLE001 - toute erreur d'indexation est renvoyée au client
         log.exception("Erreur /reindex : %s", type(exc).__name__)
         return jsonify({"status": "error", "message": str(exc)}), 500
 
@@ -240,7 +269,7 @@ def reindex() -> tuple[Response, int] | Response:
 def handle_unexpected(exc: Exception) -> HTTPException | tuple[Response, int]:
     if isinstance(exc, HTTPException):
         return exc
-    log.exception("Exception non gÃ©rÃ©e : %s", type(exc).__name__)
+    log.exception("Exception non gérée : %s", type(exc).__name__)
     return jsonify({"error": "Erreur interne du serveur."}), 500
 
 

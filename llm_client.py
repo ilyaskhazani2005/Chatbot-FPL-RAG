@@ -27,7 +27,7 @@ ENV_FALLBACK = os.getenv("GEMINI_FALLBACK_MODEL", "").strip()
 EXCLUDED_MODEL_HINTS = ("preview", "exp", "image", "tts", "live", "audio", "thinking", "embedding", "robotics")
 
 HTTP_TIMEOUT_MS = int(os.getenv("GEMINI_HTTP_TIMEOUT_MS", "15000"))
-HEDGE_DELAY_S = float(os.getenv("GEMINI_HEDGE_DELAY_S", "3.0"))
+HEDGE_DELAY_S = float(os.getenv("GEMINI_HEDGE_DELAY_S", "4.5"))
 GLOBAL_BUDGET_S = 15.0
 MIN_LLM_BUDGET_S = 1.0
 DEADLINE_MARGIN_S = 0.3
@@ -145,7 +145,7 @@ class GeminiRAGClient:
         self.available_models = sorted(available)
         chosen = pick_models(available)
         if not chosen:
-            defaults = [m for m in (ENV_PRIMARY, *PREFERRED_MODELS) if m]
+            defaults = [m for m in (ENV_PRIMARY, ENV_FALLBACK, *PREFERRED_MODELS) if m]
             chosen = list(dict.fromkeys(defaults))[:2]
             log.warning("Aucun modèle Flash confirmé par l'API ; essai de %s", chosen)
         primary = chosen[0]
@@ -155,9 +155,11 @@ class GeminiRAGClient:
 
     def quick_reply(self, text: str, lang_code: str) -> str | None:
         cleaned = _norm(text)
-        if cleaned in GREETINGS:
+        words = cleaned.split()
+        first = words[0] if words else ""
+        if cleaned in GREETINGS or (1 < len(words) <= 3 and "?" not in text and first in GREETINGS):
             return GREETING_REPLIES.get(lang_code, GREETING_REPLIES["FR"])
-        if cleaned in THANKS:
+        if cleaned in THANKS or (1 < len(words) <= 3 and "?" not in text and first in THANKS):
             return THANKS_REPLIES.get(lang_code, THANKS_REPLIES["FR"])
         return None
 
@@ -327,7 +329,8 @@ class GeminiRAGClient:
                 answer = ex.answer if len(ex.answer) <= 400 else ex.answer[:400] + "…"
                 lines.append(f"Étudiant : {ex.question}\nAssistant : {answer}")
             parts.append("<historique>\n" + "\n\n".join(lines) + "\n</historique>")
-        parts.append(f"<question>\n{question}\n</question>")
+        safe_q = re.sub(r"</?(?:contexte|historique|question)\b[^>]*>", "", question, flags=re.IGNORECASE).strip()
+        parts.append(f"<question>\n{safe_q}\n</question>")
         return "\n\n".join(parts)
 
     @staticmethod
