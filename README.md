@@ -1,4 +1,3 @@
-================================================================================
 FPL AdminBot - Assistant Administratif Intelligent Multilingue (FR / AR / EN)
 ================================================================================
 Etablissement : Universite Abdelmalek Essaadi - Faculte Polydisciplinaire de Larache (FPL)
