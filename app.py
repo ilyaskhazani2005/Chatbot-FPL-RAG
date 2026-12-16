@@ -1,8 +1,4 @@
-"""Serveur Flask du chatbot administratif FPL (FR / AR / EN)."""
 from __future__ import annotations
-
-import re
-from pathlib import Path
 
 import logging
 import os
@@ -12,7 +8,8 @@ import threading
 import time
 import uuid
 from collections import OrderedDict, deque
-from typing import Any
+from pathlib import Path
+from typing import Any, cast
 
 from flask import (
     Flask,
@@ -23,7 +20,7 @@ from flask import (
     send_from_directory,
     session,
 )
-from lang_detector import detect_language
+from lang_detector import LangInfo, detect_language
 from llm_client import Exchange, GeminiRAGClient
 from rag_engine import DATA_DIR, MultilingualRAGEngine, Passage
 from werkzeug.exceptions import HTTPException
@@ -175,17 +172,17 @@ def chat() -> tuple[Response, int] | Response:
         return jsonify({"error": f"Message trop long (max {MAX_MESSAGE_CHARS} caractères)."}), 400
 
     requested_lang = str(data.get("lang") or "").strip().upper()
-    lang_info = detect_language(user_message)
+    lang_info: LangInfo = detect_language(user_message)
     if requested_lang in {"FR", "AR", "EN"}:
         lang_names = {"FR": "Français", "AR": "العربية", "EN": "English"}
-        lang_info = {
-            **lang_info,
-            "code": requested_lang,
-            "name": lang_names[requested_lang],
-            "forced": True,
-        }
-        if "rtl" in lang_info:
-            lang_info["rtl"] = requested_lang == "AR"
+        updated: dict[str, Any] = dict(lang_info)
+        updated["code"] = requested_lang
+        updated["name"] = lang_names[requested_lang]
+        updated["forced"] = True
+        if "rtl" in updated:
+            updated["rtl"] = requested_lang == "AR"
+        lang_info = cast(LangInfo, updated)
+
     try:
         sid = _session_id()
         history = memory.get(sid)
@@ -196,10 +193,13 @@ def chat() -> tuple[Response, int] | Response:
         if quick:
             answer, cached, mode = quick, True, "greeting"
         else:
-            words = set(user_message.lower().replace('?', ' ').replace(',', ' ').split())
-            markers = {'et', 'and', 'ou', 'or', 'ca', 'cela', 'ce', 'cette', 'ces', 'delai', 'combien', 'quand', 'it', 'this', 'that', 'these', 'those', 'when', 'where'}
+            words = set(user_message.lower().replace("?", " ").replace(",", " ").split())
+            markers = {
+                "et", "and", "ou", "or", "ca", "cela", "ce", "cette", "ces",
+                "delai", "combien", "quand", "it", "this", "that", "these", "those", "when", "where",
+            }
             is_followup = bool(words & markers)
-            hint = history[-1].question if history and len(user_message.split()) <= FOLLOWUP_MAX_WORDS and is_followup else ''
+            hint = history[-1].question if history and len(user_message.split()) <= FOLLOWUP_MAX_WORDS and is_followup else ""
             retrieval = rag.retrieve(
                 user_message,
                 top_k=TOP_K,
@@ -252,9 +252,9 @@ def reindex() -> tuple[Response, int] | Response:
         auth = request.headers.get("Authorization", "")
         token = auth.removeprefix("Bearer ").strip() if auth.startswith("Bearer ") else request.headers.get("X-Admin-Token", "").strip()
         if not secrets.compare_digest(token, admin_token):
-            return jsonify({"status": "error", "message": "Non autoris?."}), 403
+            return jsonify({"status": "error", "message": "Non autorisé."}), 403
     elif request.remote_addr not in {"127.0.0.1", "::1"}:
-        return jsonify({"status": "error", "message": "Acc?s local uniquement."}), 403
+        return jsonify({"status": "error", "message": "Accès local uniquement."}), 403
     try:
         count = rag.build_index(force_rebuild=True)
         files = rag.get_pdf_files()
@@ -275,4 +275,3 @@ def handle_unexpected(exc: Exception) -> HTTPException | tuple[Response, int]:
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=int(os.getenv("PORT", "5050")), debug=False, threaded=True)
-

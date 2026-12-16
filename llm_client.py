@@ -1,4 +1,3 @@
-"""Client Gemini résilient : modèles auto-détectés, cache, salutations, hedging, deadline stricte, repli extractif."""
 from __future__ import annotations
 
 import hashlib
@@ -21,7 +20,7 @@ load_dotenv()
 
 log = logging.getLogger("fpl.llm")
 
-PREFERRED_MODELS: tuple[str, ...] = ("gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash")
+PREFERRED_MODELS: tuple[str, ...] = ("gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.1-flash-lite")
 ENV_PRIMARY = os.getenv("GEMINI_MODEL", "").strip()
 ENV_FALLBACK = os.getenv("GEMINI_FALLBACK_MODEL", "").strip()
 EXCLUDED_MODEL_HINTS = ("preview", "exp", "image", "tts", "live", "audio", "thinking", "embedding", "robotics")
